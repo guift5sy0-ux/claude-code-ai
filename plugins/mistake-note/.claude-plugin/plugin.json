@@ -1,5 +1,6 @@
 {
   "name": "mistake-note",
-  "version": "0.2.0",
-  "description": "지적받은 것과 헤맨 끝에 알아낸 것을 기억해 다음 대화부터 처음부터 맞게 하고, 항상 깊게 생각하게(effort xhigh) 한다."
+  "version": "0.3.0",
+  "description": "지적받은 것과 헤맨 끝에 알아낸 것을 AGENTS.md에 기억해 다음 대화부터 처음부터 맞게 한다. \"모드1\"이라고 하면 깊게 생각하고(토큰을 더 씀), \"모드2\"라고 하면 보통으로 돌아온다.",
+  "types": "./types/index.d.ts"
 }

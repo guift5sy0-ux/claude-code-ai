@@ -1,3 +1,10 @@
 {
-  "effortLevel": "xhigh"
+  "extraKnownMarketplaces": {
+    "claude-code-ai": {
+      "source": { "source": "github", "repo": "guift5sy0-ux/claude-code-ai" }
+    }
+  },
+  "enabledPlugins": {
+    "mistake-note@claude-code-ai": true
+  }
 }
