@@ -1,0 +1,11 @@
+{
+  "name": "claude-code-ai",
+  "owner": { "name": "guift5sy0-ux" },
+  "plugins": [
+    {
+      "name": "mistake-note",
+      "source": "./plugins/mistake-note",
+      "description": "지적받은 것과 헤맨 끝에 알아낸 것을 기억해, 다음 대화부터 처음부터 맞게 한다."
+    }
+  ]
+}
